@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>都市伝説アーカイブ — 日本と世界の都市伝説・ネットロア・現代民俗学検証</title>
+  <meta
+    name="description"
+    content="口裂け女・きさらぎ駅・バックルーム・スレンダーマン・バミューダトライアングル・死んだインターネット理論まで、日本と世界の厳選32都市伝説を「概要・発祥史・科学的／民俗学的検証」で徹底整理。進化年表・発生メカニズム・用語辞典・民俗学検定・来客数カウンター搭載。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="都市伝説アーカイブ — 日本と世界の都市伝説・ネットロア・現代民俗学検証" />
+  <meta
+    property="og:description"
+    content="日本と世界の厳選32の都市伝説を、発祥の経緯から科学的・民俗学的な検証まで収録した現代民俗アーカイブ。"
+  />
+  <meta property="og:image" content="./assets/hero-twilight.jpg" />
+  <meta name="theme-color" content="#111210" />
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="都市伝説アーカイブ トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 6a2 2 0 0 1 2-2h4.5l2 2.5H18a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6z" />
+            <circle cx="15" cy="13.5" r="2.5" stroke="#cf4738" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">都市伝説アーカイブ</span>
+          <span class="brand-sub">Urban Legends Dossier</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="主要セクション">
+        <a href="#archive" class="nav-link">伝説ファイル</a>
+        <a href="#timeline" class="nav-link">進化年表</a>
+        <a href="#anatomy" class="nav-link">発生メカニズム</a>
+        <a href="#quiz" class="nav-link">民俗学検定</a>
+        <a href="#glossary" class="nav-link">用語辞典</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visitor-counter-card" class="header-visitor-pill" id="header-visitor-pill" title="累計来客数（クリックで詳細）">
+          <span class="live-dot" id="header-live-dot" aria-hidden="true"></span>
+          <span class="header-visitor-label">来客</span>
+          <span class="header-visitor-count" id="header-visitor-count">—</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          id="header-hisator-pr"
+          class="header-pr-pill"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          title="PR・広告：HisatorNotebook — マップ・ノート・動画・AIを1つに"
+        >
+          <img src="./assets/hisator-logo.png" alt="HisatorNotebook" width="20" height="20" decoding="async" />
+          <span class="header-pr-tag">PR</span>
+          <span class="header-pr-name">HisatorNotebook</span>
+        </a>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="ダークモード／ライトモード切替"
+          title="テーマ切替"
+        >
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5" />
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          aria-label="ナビゲーションメニューを開く"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-links">
+        <a href="#archive">伝説ファイル（32件）</a>
+        <a href="#timeline">進化年表</a>
+        <a href="#anatomy">発生メカニズム</a>
+        <a href="#quiz">民俗学検定</a>
+        <a href="#glossary">用語辞典</a>
+        <a href="#visitor-counter-card">来客数カウンター</a>
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" style="grid-column:1 / -1;">PR：HisatorNotebook 公式サイト ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO: EDITORIAL FRONTISPIECE + LIVE ARCHIVE ODOMETER
+         ==================================================================== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-issue-meta">
+            <span>MODERN FOLKLORE ARCHIVE</span>
+            <span class="hero-issue-sep">/</span>
+            <span>全32ファイル収録</span>
+            <span class="hero-issue-sep">/</span>
+            <span>検証・出典ノート付</span>
+          </div>
+
+          <h1 class="hero-title">街角の囁きから、<br />現代の神話を読み解く。</h1>
+
+          <p class="hero-lead">
+            昭和の口コミパニック『口裂け女』から、深夜の異界駅『きさらぎ駅』、海外画像板発の『バックルーム』、そしてAI時代の『死んだインターネット理論』まで。日本と世界の代表的な都市伝説を、<strong>あらすじ・発祥史・科学的／現代民俗学的な検証</strong>の両面から整理した調査アーカイブです。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#archive" class="btn btn-primary" id="hero-explore-btn">32のファイルを読む</a>
+            <button type="button" class="btn btn-secondary" id="hero-random-btn">ランダムに1件開く</button>
+            <a href="#quiz" class="btn btn-ghost">民俗学検定へ</a>
+          </div>
+
+          <div class="hero-dossier-strip" aria-label="アーカイブ収録概要">
+            <div class="hero-stat-cell">
+              <span class="hero-stat-label">ARCHIVED FILES</span>
+              <span class="hero-stat-value">32 件</span>
+              <span class="hero-stat-sub">日本・世界・ネットロア・科学</span>
+            </div>
+            <div class="hero-stat-cell">
+              <span class="hero-stat-label">MEDIA TIMELINE</span>
+              <span class="hero-stat-value">19C – 2020s</span>
+              <span class="hero-stat-sub">口承から生成AI時代まで5区分</span>
+            </div>
+            <div class="hero-stat-cell">
+              <span class="hero-stat-label">FACT &amp; FOLKLORE</span>
+              <span class="hero-stat-value">全件検証付</span>
+              <span class="hero-stat-sub">心理・歴史・出典の多角分析</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="hero-plate">
+            <img
+              src="./assets/hero-twilight.jpg"
+              alt="雨上がりの夕暮れ、公衆電話ボックスと地下通路の階段が佇む日本の路地裏のイラスト"
+              width="1600"
+              height="900"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-plate-caption">
+              <span>公衆電話・地下通路・街灯——都市伝説が生まれる境界空間</span>
+              <span class="hero-plate-code">PLATE 01 · ARCHIVE</span>
+            </figcaption>
+          </div>
+
+          <div class="hero-odometer-bar" aria-label="累計来客数カウンター">
+            <div class="odometer-meta">
+              <span class="odometer-kicker">VISITOR COUNTER · 来客数</span>
+              <span class="odometer-sub">
+                <span class="live-dot" id="hero-live-dot" aria-hidden="true"></span>
+                <span id="hero-visitor-today">本日 — 名</span>
+              </span>
+            </div>
+            <div class="odometer-readout" id="hero-visitor-odometer" aria-live="polite">
+              <span class="odometer-digit">0</span>
+              <span class="odometer-digit">0</span>
+              <span class="odometer-digit">0</span>
+              <span class="odometer-digit">0</span>
+              <span class="odometer-digit">0</span>
+              <span class="odometer-digit">1</span>
+              <span class="odometer-unit">名</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: SEARCHABLE DOSSIER ARCHIVE (32 URBAN LEGENDS)
+         ==================================================================== -->
+    <section class="section" id="archive">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 01 · CLASSIFIED FOLKLORE FILES</p>
+            <h2 class="section-title">都市伝説アーカイブ（全32ファイル）</h2>
+            <p class="section-desc">
+              5つの領域から都市伝説を横断検索できます。各カードをクリックすると、発祥の一次経緯・現代民俗学や科学による検証ノート・関連ファイルまで詳しく閲覧できます。
+            </p>
+          </div>
+        </div>
+
+        <!-- Visual Category Doors -->
+        <div class="domain-grid" id="domain-grid" aria-label="分野別クイック絞り込み"></div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="archive-controls" id="archive-controls">
+          <div class="controls-top">
+            <div class="search-wrap">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <label for="archive-search" class="sr-only">都市伝説を検索</label>
+              <input
+                type="search"
+                id="archive-search"
+                class="search-input"
+                placeholder="タイトル・年代・キーワードで検索（例：きさらぎ、鏡、AI、1979）"
+                autocomplete="off"
+              />
+              <button type="button" id="archive-search-clear" class="search-clear" aria-label="検索をクリア" hidden>×</button>
+            </div>
+
+            <label for="truth-filter" class="sr-only">検証ステータスで絞り込み</label>
+            <select id="truth-filter" class="control-select" aria-label="検証ステータス">
+              <option value="all">検証分類：すべて</option>
+              <option value="folklore">民俗・集団心理</option>
+              <option value="fiction">創作・出典判明</option>
+              <option value="verified">科学的説明あり</option>
+              <option value="mystery">未解明・諸説あり</option>
+            </select>
+
+            <label for="sort-select" class="sr-only">並び替え</label>
+            <select id="sort-select" class="control-select" aria-label="並び替え">
+              <option value="code">並び順：ファイル番号</option>
+              <option value="newest">並び順：年代が新しい順</option>
+              <option value="oldest">並び順：年代が古い順</option>
+              <option value="horror">並び順：怖さレベル順</option>
+              <option value="fame">並び順：知名度順</option>
+            </select>
+
+            <button type="button" id="random-legend-btn" class="btn btn-secondary btn-sm">ランダム表示</button>
+          </div>
+
+          <div class="filter-tabs-row">
+            <div class="filter-tabs" id="category-tabs" role="group" aria-label="カテゴリ切替"></div>
+            <span class="result-summary" id="archive-result-summary">32 / 32 FILES</span>
+          </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="dossier-grid" id="dossier-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook Feature PR Card
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="68"
+              height="68"
+              alt="HisatorNotebook アプリアイコン"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">都市伝説の相関図・考察ノート・参考動画も、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・広告なし動画学習・3大AI連携（ChatGPT / Gemini / Claude）を1つに統合したオールインワンノートアプリ。リサーチ資料の整理、創作プロット、資格試験や日々の仕事まで思考の速度で構造化できます。
+            </p>
+            <ul class="sponsor-features">
+              <li>マインドマップ ＆ 自由ノート</li>
+              <li>PDF直接書き込み ＆ Office編集</li>
+              <li>3大AI ＆ AI CLI 統合ランチャー</li>
+              <li>4画面分割 ＆ 30言語対応</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトへ ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android · 無料で開始OK</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 2: MEDIA EVOLUTION TIMELINE
+         ==================================================================== -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 02 · MEDIA &amp; PROPAGATION HISTORY</p>
+            <h2 class="section-title">都市伝説の進化年表（19世紀末〜AI時代）</h2>
+            <p class="section-desc">
+              都市伝説は「人の移動」と「通信メディア」が進化するたびに姿を変えてきました。各時代の代表ファイルをクリックすると詳細調書を開けます。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: ANATOMY & FOLKLORE SCIENCE
+         ==================================================================== -->
+    <section class="section" id="anatomy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 03 · ANATOMY OF MODERN MYTHS</p>
+            <h2 class="section-title">都市伝説はなぜ生まれ、なぜ信じられるのか</h2>
+            <p class="section-desc">
+              現代民俗学と認知心理学の視点から、ただの噂が何十年も語り継がれる「都市伝説」へと結晶化する5つのメカニズムを分解します。
+            </p>
+          </div>
+        </div>
+
+        <div class="anatomy-layout">
+          <div class="anatomy-visual">
+            <img
+              src="./assets/cat-science.jpg"
+              alt="虫眼鏡、地図、資料ファイル、赤い糸が並ぶ現代民俗学者の調査デスク"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="anatomy-visual-body">
+              <h3>「嘘か本当か」の先にある面白さ</h3>
+              <p>
+                都市伝説を民俗学として読むと、単なる真偽判定を超えて「その時代の人々が何を恐れ、どんなテクノロジーに戸惑い、何を面白がったのか」という生きた社会史が浮かび上がります。事実と虚構のあわいを見極めることこそ、現代のメディア・リテラシーにも直結します。
+              </p>
+            </div>
+          </div>
+
+          <div class="mechanism-list" id="mechanism-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: INTERACTIVE FOLKLORE QUIZ
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 04 · INTERACTIVE FOLKLORE EXAM</p>
+            <h2 class="section-title">都市伝説 現代民俗学検定（全10問）</h2>
+            <p class="section-desc">
+              日本の定番口コミ、海外のネットロア、科学的検証、民俗学用語まで10問で腕試し。全問に解説付きで、スコアに応じた調査官ランクを認定します。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-shell" id="quiz-shell" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: MODERN FOLKLORE GLOSSARY
+         ==================================================================== -->
+    <section class="section" id="glossary">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 05 · LEXICON &amp; TERMINOLOGY</p>
+            <h2 class="section-title">都市伝説・現代民俗学 用語辞典</h2>
+            <p class="section-desc">
+              FOAF、オステンション、リミナルスペース、トロクスラー効果など、都市伝説を深く読み解くための重要キーワード14選。
+            </p>
+          </div>
+        </div>
+
+        <div class="glossary-search-bar">
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="glossary-search" class="sr-only">用語辞典を検索</label>
+            <input
+              type="search"
+              id="glossary-search"
+              class="search-input"
+              placeholder="用語を絞り込む（例：FOAF、錯覚、AI、ネット）"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact Bottom PR Strip
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="48"
+              height="48"
+              alt="HisatorNotebook"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span style="font-size:0.75rem;color:var(--ink-muted);">Windows / Android 対応</span>
+              </div>
+              <h3>マップもノートも動画も 1 つに — 究極の NoteBook「HisatorNotebook」</h3>
+              <p>マインドマップ・自由ノート・PDF書き込み・広告なし動画学習・3大AI連携を1つの画面で完結。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を開く ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER + LIVE VISITOR COUNTER CARD
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">都市伝説アーカイブ（Urban Legends Dossier）</p>
+          <p class="footer-text">
+            日本および世界各地の有名な都市伝説・ネットロア・科学ミステリーを、エンターテインメントとしての魅力と現代民俗学・科学検証の視点の両方からまとめた無料アーカイブサイトです。
+          </p>
+          <p class="footer-disclaimer">
+            ※ 収録内容は文化史・民俗学的な記録および検証を目的としています。実在の廃墟・私有地への無断立ち入りや危険を伴う行為（刃物・火気の使用等）は絶対に避けてください。
+          </p>
+        </div>
+
+        <!-- Live Visitor Counter Card -->
+        <div class="visitor-card" id="visitor-counter-card" aria-label="来客数カウンター">
+          <div class="visitor-card-head">
+            <span>来客数カウンター</span>
+            <span class="mono" style="font-size:0.7rem;color:var(--brass);">VISITOR STATS</span>
+          </div>
+          <div class="visitor-stats-row">
+            <div class="visitor-stat-box">
+              <span class="visitor-stat-label">累計来客数</span>
+              <span class="visitor-stat-num" id="footer-visitor-count">—</span>
+            </div>
+            <div class="visitor-stat-box">
+              <span class="visitor-stat-label">本日の来客 (JST)</span>
+              <span class="visitor-stat-num" id="footer-today-count">—</span>
+            </div>
+            <div class="visitor-stat-box">
+              <span class="visitor-stat-label">あなたの訪問</span>
+              <span class="visitor-stat-num" id="personal-visit-count">1</span>
+            </div>
+          </div>
+          <div class="visitor-status-line">
+            <span class="live-dot" id="visitor-status-dot" aria-hidden="true"></span>
+            <span id="visitor-status-note">集計データを読み込み中...</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 都市伝説アーカイブ · Published on GitHub Pages</span>
+        <span>
+          関連リンク：
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+          ·
+          <a href="https://github.com/PG-Darksan/urban-legends" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       DOSSIER DETAIL MODAL
+       ====================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="dossier-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-id-row">
+          <span class="dossier-id" id="modal-code">FILE-JP-01</span>
+          <span class="stamp-badge stamp-folklore" id="modal-stamp">民俗・集団心理</span>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="modal-bookmark-btn" aria-pressed="false">しおり</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="modal-copy-link-btn">共有リンク</button>
+          <button type="button" class="icon-btn" id="modal-close-btn" aria-label="閉じる">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-prev-btn">← 前のファイル</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-next-btn">次のファイル →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./js/data-legends.js"></script>
+  <script src="./js/data-knowledge.js"></script>
+  <script src="./js/counter.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
