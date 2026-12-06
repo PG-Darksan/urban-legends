@@ -492,13 +492,6 @@
 
   function renderStanceBlock(item) {
     const picked = state.stances[item.id] || null;
-    let believePct = item.believeSeed;
-    if (picked === "believe") {
-      believePct = Math.min(92, item.believeSeed + 6);
-    } else if (picked === "skeptic") {
-      believePct = Math.max(8, item.believeSeed - 6);
-    }
-    const skepticPct = 100 - believePct;
 
     return `
       <div class="stance-box" id="modal-stance-box">
@@ -519,13 +512,6 @@
           <button type="button" class="stance-btn ${picked === "skeptic" ? "is-picked-skeptic" : ""}" data-stance="skeptic">
             創作・科学や心理で説明できる
           </button>
-        </div>
-        <div class="stance-bar" role="img" aria-label="ロマン派 ${believePct}% / 検証派 ${skepticPct}%">
-          <div class="stance-bar-believe" style="width:${believePct}%"></div>
-        </div>
-        <div class="stance-labels">
-          <span>ロマン・未解明派 ${believePct}%</span>
-          <span>検証・合理派 ${skepticPct}%</span>
         </div>
       </div>
     `;
