@@ -2,7 +2,7 @@
 
 日本と世界の有名な都市伝説・ネットロア・歴史科学ミステリーを、**あらすじ・発祥史・科学的／現代民俗学的な検証**の両面から整理したWebアーカイブサイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/urban-legends/
+- **公開URL（GitHub Pages）**: https://urban-legends.hisator-notebook.com/
 - **スポンサー広告（PR）**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な機能
